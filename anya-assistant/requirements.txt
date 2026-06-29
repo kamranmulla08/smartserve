@@ -1,0 +1,26 @@
+# ===== ANYA AI ASSISTANT - Python Dependencies =====
+# Install with: pip install -r requirements.txt
+
+# Core AI brain
+anthropic==0.40.0
+
+# Wake word detection (lightweight, runs offline)
+pvporcupine==3.0.2
+
+# Speech recognition (converts your voice -> text)
+SpeechRecognition==3.10.4
+PyAudio==0.2.14
+
+# Text-to-speech (Anya's female voice) - online, high quality
+edge-tts==6.1.12
+pygame==2.6.0
+pyttsx3==2.90
+
+# Daily briefing data sources
+requests==2.32.3
+python-dotenv==1.0.1
+
+# Calendar integration (Google Calendar)
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+google-api-python-client==2.149.0
